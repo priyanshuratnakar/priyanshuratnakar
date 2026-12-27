@@ -48,7 +48,7 @@ const APPS=[
  ['gta','gta-vi-factory.exe','palm','#c2357f',['long gameplay in,','reels out. posted','while you play.'],'python · mac'],
  ['diary','dear-diary.app','diary','#6d3fc4',['a private diary','for your mac, with','an ai to talk to.'],'swift · mac'],
  ['sketch','sketch-mode.crx','pencil','#b7791f',['makes your x','timeline look','hand-drawn.'],'chrome extension'],
- ['iplayd','iplayd.exe','dpad','#b3262b',['letterboxd','for gamers.','waitlist is open.'],'react · web'],
+ ['iplayd','iplayd.exe','dpad','#b3262b',['letterboxd','for gamers.','play it now.'],'react · web'],
  ['kabir','kabir.exe','siren','#2f5fb8',['a bot that helped','people hit by','cybercrime.'],'next.js · 2023'],
  ['quick','quickplayer.exe','tv','#8a5a3c',['plays a random','episode, so lunch',"doesn't get cold."],'next.js · 2022']];
 async function apps(){
